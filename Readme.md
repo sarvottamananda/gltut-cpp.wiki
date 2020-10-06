@@ -102,7 +102,7 @@ Options :
 $ ./build/src/cs4-ground/cs3-ground
 ```
 
-![Tutorial 4](imgs/cs3-ground.png)
+![Tutorial 4](imgs/cs4-ground.png)
 
 Same options and keys as before.
 
