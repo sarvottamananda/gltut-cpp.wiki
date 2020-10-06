@@ -96,6 +96,16 @@ Options :
 -    **--height** _h_ for window height _h_
 -    **--width** _w_ for window width _w_
 
+#### Tutorial 4 - Terrain
+
+```
+$ ./build/src/cs4-ground/cs3-ground
+```
+
+![Tutorial 4](imgs/cs3-ground.png)
+
+Same options and keys as before.
+
 ***
 
 
