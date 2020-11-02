@@ -1,3 +1,3 @@
-Welcome to the opengl-snippets wiki!
+Welcome to the opengl-tutorials using C++ wiki!
 
 [Readme](Readme)
