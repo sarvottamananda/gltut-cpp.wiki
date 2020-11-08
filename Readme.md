@@ -1,10 +1,11 @@
-# OpenGL Snippets - Simple Code Snippets for OpenGL/C++ in Linux for Students
+# GLTut  - Simple Code Bits for OpenGL/Linux/C++
 
-<p align="center">
-	<img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat">
-	<img src="https://img.shields.io/badge/first--timers--only-friendly-blue.svg">
-	<img src="https://travis-ci.org/freeCodeCamp/how-to-contribute-to-open-source.svg?branch=master">
-</p>
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat)](http://makeapullrequest.com)
+[![First timers only friendly](https://img.shields.io/badge/first--timers--only-friendly-blue.svg?style=flat)](https://github.com/sarvottamananda/)
+[![Open Source Love](https://firstcontributions.github.io/open-source-badges/badges/open-source-v1/open-source.svg)](https://github.com/firstcontributions/open-source-badges)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+[![Build Status](https://travis-ci.com/sarvottamananda/gltut-cpp.svg?branch=master)](https://travis-ci.com/sarvottamananda/gltut-cpp)
+[![Build Status](https://travis-ci.com/sarvottamananda/gltut-cpp.svg?branch=develop)](https://travis-ci.com/sarvottamananda/gltut-cpp)
 
 ***
 
@@ -45,37 +46,37 @@ $ meson test -C build
 #### Tutorial 0 - OpenGL Sap Green window
 
 ```
-$ ./build/src/cs0-window/cs0-window 
+$ ./build/src/cs0/cs0-window 
 ```
 
-![Tutorial 0](imgs/cs0-window.png)
+![Tutorial 0](https://raw.githubusercontent.com/wiki/sarvottamananda/glbits-cpp/imgs/cs0-window.png)
 
 
 
 #### Tutorial 1 - Simple OpenGL Triangles
 
 ```
-$ ./build/src/cs1-triangles/cs1-triangles
+$ ./build/src/cs1/cs1-triangles
 ```
 
-![Tutorial 1](imgs/cs1-triangles.png)
+![Tutorial 1](https://raw.githubusercontent.com/wiki/sarvottamananda/glbits-cpp/imgs/cs1-triangles.png)
 
 
 #### Tutorial 2 - Moving Triangles
 
 ```
-$ ./build/src/cs2-moving/cs2-moving
+$ ./build/src/cs2/cs2-moving
 ```
 
-![Tutorial 2](imgs/cs2-moving.png)
+![Tutorial 2](https://raw.githubusercontent.com/wiki/sarvottamananda/glbits-cpp/imgs/cs2-moving.png)
 
 #### Tutorial 3 - Skybox
 
 ```
-$ ./build/src/cs3-skybox/cs3-skybox
+$ ./build/src/cs3/cs3-skybox
 ```
 
-![Tutorial 3](imgs/cs3-skybox.png)
+![Tutorial 3](https://raw.githubusercontent.com/wiki/sarvottamananda/glbits-cpp/imgs/cs3-skybox.png)
 
 Contol the camera and the cube with following keys
 
@@ -99,19 +100,37 @@ Options :
 #### Tutorial 4 - Terrain
 
 ```
-$ ./build/src/cs4-ground/cs3-ground
+$ ./build/src/cs4/cs4-ground
 ```
 
-![Tutorial 4](imgs/cs4-ground.png)
+![Tutorial 4](https://raw.githubusercontent.com/wiki/sarvottamananda/glbits-cpp/imgs/cs4-ground.png)
 
-Same options and keys as before.
+Same options and controls as before.
+
+#### Tutorial 5 - Lighting
+
+```
+$ ./build/src/cs5/cs5-lighting
+```
+
+![Tutorial 5](https://raw.githubusercontent.com/wiki/sarvottamananda/glbits-cpp/imgs/cs5-lighting.jpg)
+
+#### Tutorial 6 - Reflection
+
+The reflections are not perfect, for example, we do not clip the cubes properly
+at the ground, though it can be done using clip and culling planes in OpenGL.
+
+```
+$ ./build/src/cs6/cs6-reflection
+```
+
+![Tutorial 6](https://raw.githubusercontent.com/wiki/sarvottamananda/glbits-cpp/imgs/cs6-reflection.jpg)
 
 ***
 
 
-<details>
-<summary>
-<a class="btnfire small stroke"><em class="fas fa-chevron-circle-down"></em>&nbsp;&nbsp;Frequently Asked Questions</a>    
+<details> <summary> <a class="btnfire small stroke"><em class="fas
+fa-chevron-circle-down"></em>&nbsp;&nbsp;Frequently Asked Questions</a>
 </summary>
 
 <ul>
